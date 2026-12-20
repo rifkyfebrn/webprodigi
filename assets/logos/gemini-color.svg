@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="spectrum" x1="0" y1="1" x2=".82" y2="0">
+      <stop offset="0" stop-color="#4fb7ee"/>
+      <stop offset=".42" stop-color="#4285f4"/>
+      <stop offset=".68" stop-color="#9573e8"/>
+      <stop offset="1" stop-color="#f05c79"/>
+    </linearGradient>
+  </defs>
+  <path d="M16 0C16 8 24 16 32 16 24 16 16 24 16 32 16 24 8 16 0 16 8 16 16 8 16 0Z" fill="url(#spectrum)"/>
+</svg>
