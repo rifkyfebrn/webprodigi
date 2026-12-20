@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="Cek status pembayaran ProDigitalStoreKu" />
+    <title>Cek Status — ProDigitalStoreKu</title>
+    <link rel="icon" href="assets/brand.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css?v=storeku-1" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="ProDigitalStoreKu, kembali ke beranda">
+        <img class="brand-mark" src="assets/brand.svg" alt="" width="38" height="38" />
+        <span>ProDigitalStore<span class="brand-end">Ku</span></span>
+      </a>
+    </header>
+    <main class="status-page wrap">
+      <section class="status-hero">
+        <div class="section-label">STATUS PESANAN</div>
+        <h1>Cek pembayaranmu</h1>
+        <p>Masukkan nomor invoice yang kamu terima setelah membuat pesanan.</p>
+        <form class="status-search" id="statusForm">
+          <input
+            id="invoiceInput"
+            aria-label="Nomor invoice"
+            required
+            placeholder="Contoh: PDS-12345678"
+            autocomplete="off"
+          />
+          <button class="btn btn-primary">Cek Status</button>
+        </form>
+      </section>
+      <section id="statusResult" aria-live="polite"></section>
+    </main>
+    <script src="supabase-config.js?v=orders-v2"></script>
+    <script src="status.js?v=failed-status"></script>
+  </body>
+</html>

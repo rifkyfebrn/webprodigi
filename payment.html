@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="Pembayaran QRIS ProDigitalStoreKu" />
+    <title>Pembayaran — ProDigitalStoreKu</title>
+    <link rel="icon" href="assets/brand.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css?v=storeku-1" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="ProDigitalStoreKu, kembali ke beranda">
+        <img class="brand-mark" src="assets/brand.svg" alt="" width="38" height="38" />
+        <span>ProDigitalStore<span class="brand-end">Ku</span></span>
+      </a>
+      <a class="btn btn-dark" href="status.html">
+        <svg class="icon icon-receipt" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M5 21.5v-19l3.5 2 3.5-2 3.5 2 3.5-2v19l-3.5-2-3.5 2-3.5-2zM9 9h6m-6 4h4" />
+        </svg>
+        Cek Status
+      </a>
+    </header>
+    <main class="payment-page wrap">
+      <section class="payment-layout" id="paymentContent">
+        <div class="empty-state"><h1>Memuat pembayaran...</h1></div>
+      </section>
+    </main>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="supabase-config.js?v=orders-v2"></script>
+    <script src="payment.js?v=storeku-1"></script>
+  </body>
+</html>
